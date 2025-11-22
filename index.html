@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thakur Sawan Singh — Cyber Neon Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cursor-glow"></div>
+<canvas id="cursorCanvas"></canvas>
+
+<header class="nav">
+  <div class="logo tilt">TSS</div>
+  <nav class="links">
+    <a href="#hero" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#experience" class="nav-link">Experience</a>
+    <a href="#resume" class="nav-link">Resume</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+</header>
+
+<section id="hero" class="section hero">
+  <div class="hero-bg">
+    <div class="bloom"></div>
+    <div class="neon-sweep"></div>
+    <svg class="skyline" viewBox="0 0 1200 300" preserveAspectRatio="none">
+      <path d="M0,260 L1200,260 L1200,300 L0,300 Z" fill="#0b0b12"></path>
+      <path d="M0,260 L120,240 L160,200 L190,220 L230,180 L260,210 L310,160 L350,230 L380,210 L420,240 L480,190 L520,230 L580,180 L620,220 L680,200 L720,240 L780,210 L820,230 L880,200 L920,240 L980,210 L1040,230 L1100,210 L1200,240 L1200,260 L0,260 Z" fill="url(#grad)"></path>
+      <defs>
+        <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#2fffdc"/>
+          <stop offset="50%" stop-color="#a45bff"/>
+          <stop offset="100%" stop-color="#ff2da4"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <h1 class="title reveal">Thakur Sawan Singh</h1>
+    <p class="subtitle reveal">AI Engineer • Data Scientist • ML Developer</p>
+    <div class="typewriter reveal" id="typewriter"></div>
+    <div class="cta">
+      <a href="#projects" class="btn neon tilt">View Projects</a>
+      <a href="#contact" class="btn outline tilt">Hire Me</a>
+    </div>
+  </div>
+
+  <div class="cube-wrap">
+    <div class="cube" id="neonCube">
+      <div class="face f1"></div>
+      <div class="face f2"></div>
+      <div class="face f3"></div>
+      <div class="face f4"></div>
+      <div class="face f5"></div>
+      <div class="face f6"></div>
+    </div>
+    <button class="btn cube-btn tilt" id="cubeToggle">Rotate</button>
+  </div>
+
+  <canvas id="heroParticles"></canvas>
+</section>
+
+<section id="about" class="section about">
+  <div class="section-head reveal">
+    <h2>About Me</h2>
+    <p>Interactive timeline and neon portrait</p>
+  </div>
+  <div class="about-grid">
+    <div class="portrait glass tilt">
+      <img alt="Portrait" src="./sawan.jpg"/>
+    </div>
+    <div class="timeline">
+      <div class="node reveal">
+        <div class="dot"></div>
+        <div class="content glass">
+          <h3>2023</h3>
+          <p>Started building intelligent systems and ML pipelines.</p>
+        </div>
+      </div>
+      <div class="node reveal">
+        <div class="dot"></div>
+        <div class="content glass">
+          <h3>2024</h3>
+          <p>Led data projects with deep learning and analytics.</p>
+        </div>
+      </div>
+      <div class="node reveal">
+        <div class="dot"></div>
+        <div class="content glass">
+          <h3>2025</h3>
+          <p>Crafting AI experiences with cyber-neon interfaces.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section skills">
+  <div class="section-head reveal">
+    <h2>Skills</h2>
+    <p>Animated skill universe</p>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-badge tilt" data-skill="Python">Python</div>
+    <div class="skill-badge tilt" data-skill="C">C</div>
+    <div class="skill-badge tilt" data-skill="C++">C++</div>
+    <div class="skill-badge tilt" data-skill="HTML">HTML</div>
+    <div class="skill-badge tilt" data-skill="CSS">CSS</div>
+    <div class="skill-badge tilt" data-skill="JavaScript">JS</div>
+    <div class="skill-badge tilt" data-skill="ML">ML</div>
+    <div class="skill-badge tilt" data-skill="DL">DL</div>
+    <div class="skill-badge tilt" data-skill="NumPy">NumPy</div>
+    <div class="skill-badge tilt" data-skill="Pandas">Pandas</div>
+    <div class="skill-badge tilt" data-skill="Matplotlib">Matplotlib</div>
+    <div class="skill-badge tilt" data-skill="DBMS">DBMS</div>
+    <div class="skill-badge tilt" data-skill="OS">OS</div>
+    <div class="skill-badge tilt" data-skill="IoT">IoT</div>
+    <div class="skill-badge tilt" data-skill="React">React basics</div>
+    <div class="skill-badge tilt" data-skill="Flutter">Flutter basics</div>
+  </div>
+  <div class="skill-bars">
+    <div class="bar reveal"><span>Python</span><div class="fill" style="--target:90%"></div></div>
+    <div class="bar reveal"><span>ML/DL</span><div class="fill" style="--target:85%"></div></div>
+    <div class="bar reveal"><span>Data Viz</span><div class="fill" style="--target:80%"></div></div>
+    <div class="bar reveal"><span>Web</span><div class="fill" style="--target:75%"></div></div>
+  </div>
+</section>
+
+<section id="projects" class="section projects">
+  <div class="section-head reveal">
+    <h2>Projects</h2>
+    <p>Interactive 3D grid</p>
+  </div>
+  <div class="project-grid">
+    <div class="project-card tilt reveal" data-title="Hate Speech Detection" data-desc="NLP pipeline detecting toxicity with neon-precise UI." data-highlight="true">Hate Speech Detection</div>
+    <div class="project-card tilt reveal" data-title="Heart Failure Mortality Prediction" data-desc="Gradient boosting predicts risk with clinical features.">Heart Failure Mortality Prediction</div>
+    <div class="project-card tilt reveal" data-title="Credit EDA" data-desc="Exploratory analysis for credit risk with rich visuals.">Credit EDA</div>
+    <div class="project-card tilt reveal highlight" data-title="Mooshak Smart Waste Segregation" data-desc="IoT vision system for real-time waste sorting with ML.">Mooshak Smart Waste Segregation System</div>
+  </div>
+</section>
+
+<section id="experience" class="section experience">
+  <div class="section-head reveal">
+    <h2>Experience</h2>
+    <p>Neon timeline</p>
+  </div>
+  <div class="timeline exp">
+    <div class="node reveal">
+      <div class="dot"></div>
+      <div class="content glass">
+        <h3>Data Science Intern — Personifwy</h3>
+        <p>May–June 2025</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="section resume">
+  <div class="section-head reveal">
+    <h2>Resume</h2>
+    <p>Download</p>
+  </div>
+  <a class="btn neon tilt pulse" id="resumeDownload" href="/mnt/data/resume.2.pdf" download>Download Resume</a>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="section-head reveal">
+    <h2>Contact</h2>
+    <p>Futuristic form</p>
+  </div>
+  <div class="contact-info">
+    <div class="info glass"><span>Email</span><a href="mailto:thakursawansingh654@gmail.com">thakursawansingh654@gmail.com</a></div>
+    <div class="info glass"><span>Phone</span><a href="tel:+917986737219">7986737219</a></div>
+    <div class="info glass"><span>Location</span><span>Ludhiana, Punjab, India</span></div>
+  </div>
+  <form class="contact-form">
+    <div class="field"><input type="text" placeholder="Your Name" required class="tilt"></div>
+    <div class="field"><input type="email" placeholder="Your Email" required class="tilt"></div>
+    <div class="field"><textarea placeholder="Your Message" required class="tilt"></textarea></div>
+    <button type="submit" class="btn outline tilt" id="sendBtn">Send Message</button>
+  </form>
+</section>
+
+<div class="modal" id="projectModal">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-content glass">
+    <button class="close btn outline tilt" id="modalClose">Close</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <div class="modal-animation" id="modalAnimation"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-line"></div>
+  <p>© 2025 Thakur Sawan Singh</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
